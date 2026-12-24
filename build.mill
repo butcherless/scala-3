@@ -11,7 +11,7 @@ import mill.contrib.scoverage.ScoverageModule
 object Versions {
   val scala      = "3.9.0"
   // main
-  val zio        = "2.1.27"
+  val zio        = "2.1.28"
   val zioPrelude = "1.0.0-RC48"
   val zioLogging = "2.5.5"
   val zioHttp    = "3.11.6"
