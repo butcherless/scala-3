@@ -14,7 +14,7 @@ object Versions {
   val zio        = "2.1.28"
   val zioPrelude = "1.0.0-RC48"
   val zioLogging = "2.5.5"
-  val zioHttp    = "3.11.6"
+  val zioHttp    = "3.12.1"
   val zioJson    = "1.1.3"
   // test
   val scalatest      = "3.2.20"
