@@ -47,7 +47,7 @@ sbt pills/stryker           # mutation testing
 ## Build tool parity
 
 - `project/Versions.scala`/`project/Dependencies.scala` and the `Versions` object in `build.mill` have no shared source. **When changing a dependency, the Scala version, scalac options or module structure, update both.**
-- Renovate only tracks the sbt side, so the `bump-versions` skill keeps Mill and `.mill-version` current. It automerges library bumps in `project/Versions.scala`, which leaves `build.mill` behind until someone copies the version there.
+- Renovate bumps the commented library versions in both files in one PR. Everything else on the Mill side (`.mill-version`, `scoverage`, Scala, ZIO Prelude) is kept current with the `bump-versions` skill.
 - `.github/workflows/dependency-updates.yml` reports both sides on Fridays at 15:00 UTC or on a manual trigger, and changes nothing: sbt and Mill library updates (plus Mill's meta-build plugins), the latest Scala LTS, sbt plugins, sbt/Mill/scalafmt versions and new GitHub Actions majors. A dependency that shows up on only one side means the two builds have drifted.
 - sbt's `assemblyMergeStrategy` uses `MergeStrategy.last` for some duplicate netty/module-info files. Mill has no such rule and uses `Rule.ExcludePattern`, which is equivalent for a runnable jar but not byte-identical.
 - Stryker4s is sbt-only. Mill's plugin can only wire one test module, so it can't cover both `pills.test` and `pills.zioTest`.
@@ -59,7 +59,7 @@ sbt pills/stryker           # mutation testing
 - **Transitive deps**: left to the resolver; override only for a known vulnerability or binary incompatibility.
 - **sbt plugins, sbt, Mill, scalafmt**: stable GA only.
 - **GitHub Actions**: floating major tags (`actions/checkout@v7`), not SHAs. Only a new major needs a manual bump.
-- **Library versions** reach Renovate through the `// renovate:` comment above each one in `project/Versions.scala`. A version without that comment isn't tracked; ZIO Prelude has none because of its exception.
+- **Library versions** reach Renovate through the `// renovate:` comment above each one in `project/Versions.scala` and `build.mill`. A version without that comment isn't tracked; ZIO Prelude has none because of its exception.
 - **Updates**: patch/minor are free. Major bumps need a migration-guide review and a passing compile and test run on **both** builds. See the `bump-versions` skill.
 
 ## Mutation testing (Stryker4s)

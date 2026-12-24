@@ -1,8 +1,8 @@
 name: Dependency Updates
 
 # Report-only: lists what could be bumped in the step summary and never edits a file. Renovate
-# (renovate.json) only tracks the sbt side, so this is the only automated signal for Mill, the
-# Mill version, the Scala LTS rule and new GitHub Actions majors. Acting on it is the
+# (renovate.json) doesn't track the Mill version or its plugins, so this is the only automated
+# signal for them, the Scala LTS rule and new GitHub Actions majors. Acting on it is the
 # `bump-versions` skill's job; see CLAUDE.md's "Versioning policy" and "Build tool parity".
 
 on:

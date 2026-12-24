@@ -12,7 +12,7 @@
     {
       "customType": "regex",
       "description": "Library versions: the sbt manager can't resolve a val defined in another file",
-      "managerFilePatterns": ["/^project/Versions\\.scala$/"],
+      "managerFilePatterns": ["/^project/Versions\\.scala$/", "/^build\\.mill$/"],
       "matchStrings": [
         "// renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+val \\w+\\s*=\\s*\"(?<currentValue>[^\"]+)\""
       ],

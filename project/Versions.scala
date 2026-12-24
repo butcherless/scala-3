@@ -1,6 +1,6 @@
 // Renovate reads the `renovate:` comments (see renovate.json), because it can't resolve these
 // values from Dependencies.scala. A new version needs its own comment. `scala` and `zioPrelude`
-// have none on purpose. Keep build.mill's `Versions` in step.
+// have none on purpose. build.mill has the same comments.
 object Versions {
   val scala      = "3.9.0"
   // main
