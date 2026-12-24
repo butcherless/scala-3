@@ -8,6 +8,17 @@
   "extends": [
     "config:recommended"
   ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Library versions: the sbt manager can't resolve a val defined in another file",
+      "managerFilePatterns": ["/^project/Versions\\.scala$/"],
+      "matchStrings": [
+        "// renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+val \\w+\\s*=\\s*\"(?<currentValue>[^\"]+)\""
+      ],
+      "versioningTemplate": "maven"
+    }
+  ],
   "sbt": {
     "enabled": true
   },
