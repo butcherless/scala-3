@@ -25,7 +25,7 @@ object Versions {
   // test
   // renovate: datasource=maven depName=org.scalatest:scalatest_3
   val scalatest      = "3.2.20"
-  val scoverage      = "2.5.2"
+  val scoverage      = "2.5.3"
 }
 
 /** Settings shared by every module (mirrors sbt's `commonSettings`). */
