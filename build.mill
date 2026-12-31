@@ -14,7 +14,7 @@ object Versions {
   val scala      = "3.9.0"
   // main
   // renovate: datasource=maven depName=dev.zio:zio_3
-  val zio        = "2.1.28"
+  val zio        = "2.2.0"
   val zioPrelude = "1.0.0-RC48"
   // renovate: datasource=maven depName=dev.zio:zio-logging-slf4j_3
   val zioLogging = "2.5.5"
