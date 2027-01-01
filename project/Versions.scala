@@ -6,7 +6,7 @@ object Versions {
   // main
   // renovate: datasource=maven depName=dev.zio:zio_3
   val zio        = "2.2.0"
-  val zioPrelude = "1.0.0-RC48"
+  val zioPrelude = "1.0.0-RC49"
   // renovate: datasource=maven depName=dev.zio:zio-logging-slf4j_3
   val zioLogging = "2.5.5"
   // renovate: datasource=maven depName=dev.zio:zio-http_3
